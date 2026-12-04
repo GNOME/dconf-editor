@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: dconf master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/dconf-editor/issues/\n"
 "POT-Creation-Date: 2026-10-07 01:27+0000\n"
-"PO-Revision-Date: 2026-12-03 11:24+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -131,7 +131,7 @@ msgstr "La ubicació s'ha afegit a les adreces d'interés"
 #. Translators: accessible description of the switch for bookmarking current path in the bookmarks popover
 #: editor/bookmarks.ui:71
 msgid "Toggle to bookmark this location"
-msgstr "Commuta per a afegir aquesta ubicació a les adreces d'interés"
+msgstr "Commuta per a afegir esta ubicació a les adreces d'interés"
 
 #. Translators: text that might appear in the bookmarks popover in place of the switch and its label
 #: editor/bookmarks.ui:96
@@ -146,12 +146,12 @@ msgstr "Gestioneu les vostres adreces d'interés"
 #. Translators: label of the switch in the bookmarks popover, when searching
 #: editor/bookmarks.vala:404
 msgid "Bookmark this Search"
-msgstr "Afig aquesta cerca a les adreces d'interés"
+msgstr "Afig esta cerca a les adreces d'interés"
 
 #. Translators: label of the switch in the bookmarks popover, when browsing
 #: editor/bookmarks.vala:407
 msgid "Bookmark this Location"
-msgstr "Afig aquesta ubicació a les adreces d'interés"
+msgstr "Afig esta ubicació a les adreces d'interés"
 
 #. Translators: on really small windows, name of the view when showing a folder properties, displayed in the headerbar
 #: editor/browser-headerbar.vala:165
@@ -173,7 +173,7 @@ msgstr "Refresca"
 #: editor/browser-view.vala:87
 msgid "This folder content has changed. Do you want to reload the view?"
 msgstr ""
-"El contingut d'aquesta carpeta ha canviat. Voleu tornar a carregar la vista?"
+"El contingut d'esta carpeta ha canviat. Voleu tornar a carregar la vista?"
 
 #. Translators: button of an infobar to reload the keys list because of a new key (for example)
 #. Translators: button of an infobar to reload the key properties because something has changed
@@ -185,7 +185,7 @@ msgstr "Actualitza"
 #: editor/browser-view.vala:93
 msgid "This key’s properties have changed. Do you want to reload the view?"
 msgstr ""
-"Les propietats d'aquesta clau han canviat. Voleu tornar a carregar la vista?"
+"Les propietats d'esta clau han canviat. Voleu tornar a carregar la vista?"
 
 #. Translators: command-line message, when the user uses the backward/forward buttons of the mouse
 #: editor/browser-window.vala:906
@@ -231,7 +231,7 @@ msgid ""
 msgstr ""
 "L'editor del dconf és una eina que permet l'edició directa de la "
 "configuració de la base dades del dconf. Això és útil quan es desenvolupen "
-"aplicacions que usen aquestes configuracions."
+"aplicacions que usen estes configuracions."
 
 #: editor/ca.desrt.dconf-editor.metainfo.xml.in:17
 msgid ""
@@ -314,8 +314,8 @@ msgid ""
 "pathbar state at this path."
 msgstr ""
 "Si la clau «restore-view» s'ha establit a «true»,i si el camí sol·licitat a "
-"l'inici és el camí pare d'aquest, l'Editor de Dconf intentarà restaurar "
-"l'estat de la barra de camins en aquest camí."
+"l'inici és el camí pare d'este, l'Editor de Dconf intentarà restaurar "
+"l'estat de la barra de camins en este camí."
 
 #. Translators: summary of a settings key, see 'dconf-editor /ca/desrt/dconf-editor/saved-view'
 #: editor/ca.desrt.dconf-editor.gschema.xml:145
@@ -329,7 +329,7 @@ msgid ""
 "navigate to this path."
 msgstr ""
 "Si la clau «restore-view» s'ha establit a «true», l'editor del dconf intenta "
-"a l'inici navegar a aquest camí."
+"a l'inici navegar a este camí."
 
 #. Translators: summary of a settings key, see 'dconf-editor /ca/desrt/dconf-editor/show-warning'
 #: editor/ca.desrt.dconf-editor.gschema.xml:152
@@ -375,8 +375,8 @@ msgstr ""
 "Es descoratja el valor «unsafe»: per a les claus que tenen un tipus entubat "
 "no especial, actualitza el valor de la clau cada colp que alguna cosa canvia "
 "a l'entrada, o siga incloent estats intermedis. El valor «safe» demana "
-"confirmació en aquests casos, però permet canvis instantanis per a booleans "
-"i booleans anul·lables, enums i senyaladors. Els valors «always-confirm-"
+"confirmació en estos casos, però permet canvis instantanis per a booleans i "
+"booleans anul·lables, enums i senyaladors. Els valors «always-confirm-"
 "implicit» i «always-confirm-explicit» sempre demanen confirmació, però el "
 "primer aplica el canvi si canvieu el camí mentre que el segon el descarta. "
 "El valor «always-delay» afig cada canvi en mode de retardament, permetent "
@@ -413,7 +413,7 @@ msgid ""
 "will determine if any action is taken inside of a browser window when either "
 "is pressed."
 msgstr ""
-"Per als usuaris amb ratolins que tenen els botons «Avant» i «Arrere» aquesta "
+"Per als usuaris amb ratolins que tenen els botons «Avant» i «Arrere» esta "
 "clau determinarà si es pren alguna acció dins de la finestra del navegador "
 "quan es prem una."
 
@@ -430,7 +430,7 @@ msgid ""
 "will set which button activates the “Back” command in a browser window. "
 "Possible values range between 6 and 14."
 msgstr ""
-"Per als usuaris amb ratolins que tenen els botons «Avant» i «Arrere» aquesta "
+"Per als usuaris amb ratolins que tenen els botons «Avant» i «Arrere» esta "
 "clau establirà quin botó activarà l'ordre «Arrere» en una finestra del "
 "navegador. El rang de valors possibles és entre 6 i 14."
 
@@ -447,7 +447,7 @@ msgid ""
 "will set which button activates the “Forward” command in a browser window. "
 "Possible values range between 6 and 14."
 msgstr ""
-"Per als usuaris amb ratolins que tenen els botons «Avant» i «Arrere» aquesta "
+"Per als usuaris amb ratolins que tenen els botons «Avant» i «Arrere» esta "
 "clau establirà quin botó activarà l'ordre «Avant» en una finestra del "
 "navegador. El rang de valors possibles és entre 6 i 14."
 
@@ -467,10 +467,10 @@ msgid ""
 msgstr ""
 "L'editor de Dconf pot supervisar si els esquemes s'afigen o trauen de les "
 "múltiples ubicacions possibles. Això es fa comprovant cada tres segons si la "
-"llista d'esquemes ha canviat. Com que aquesta forma de fer és poc òptima, "
-"aquesta funció es pot desactivar establint aquesta bandera com a «falsa». "
-"Tingueu en compte que aquesta opció s'eliminarà quan es trobe una millor "
-"manera de fer les coses."
+"llista d'esquemes ha canviat. Com que esta forma de fer és poc òptima, esta "
+"funció es pot desactivar establint esta bandera com a «falsa». Tingueu en "
+"compte que esta opció s'eliminarà quan es trobe una millor manera de fer les "
+"coses."
 
 #. Translators: summary of a settings key, see 'dconf-editor /ca/desrt/dconf-editor/relocatable-schemas-enabled-mappings'
 #: editor/ca.desrt.dconf-editor.gschema.xml:210
@@ -486,11 +486,12 @@ msgid ""
 "reserved for Dconf Editor own mappings; “Startup” is for mapping a "
 "relocatable schema from the command-line."
 msgstr ""
-"Banderes per a les instal·lacions de mapatge d'esquemes reubicables. L'«"
-"Usuari» permet mapatges definits per la clau «relocatable-schemas-user-paths"
-"»; «Built-in» permet els mapatges coneguts que s'hagen codificat en l'Editor "
-"de Dconf; «Intern» està reservat per als mapatges propis de l'editor Dconf; «"
-"Startup» és per mapatges d'esquemes reubicables des de la línia d'ordres."
+"Banderes per a les instal·lacions de mapatge d'esquemes reubicables. "
+"L'«Usuari» permet mapatges definits per la clau «relocatable-schemas-user-"
+"paths»; «Built-in» permet els mapatges coneguts que s'hagen codificat en "
+"l'Editor de Dconf; «Intern» està reservat per als mapatges propis de "
+"l'editor Dconf; «Startup» és per mapatges d'esquemes reubicables des de la "
+"línia d'ordres."
 
 #. Translators: summary of a settings key, see 'dconf-editor /ca/desrt/dconf-editor/relocatable-schemas-user-paths'
 #: editor/ca.desrt.dconf-editor.gschema.xml:217
@@ -525,8 +526,8 @@ msgid ""
 "to that subfolder directly. This flag enables that behaviour."
 msgstr ""
 "Quan una carpeta només conté una subcarpeta i no hi ha claus, l'Editor de "
-"Dconf pot saltar directament a aquesta subcarpeta. Aquest senyalador "
-"habilita aquest comportament."
+"Dconf pot saltar directament a esta subcarpeta. Este senyalador habilita "
+"este comportament."
 
 #. Translators: summary of a settings key, see 'dconf-editor /ca/desrt/dconf-editor/bookmarks'
 #: editor/ca.desrt.dconf-editor.gschema.xml:233
@@ -605,7 +606,7 @@ msgid ""
 "character should be included as the last character in the array."
 msgstr ""
 "El tipus bytestring s'usa en general per a passar cadenes de caràcters que "
-"poden ser utf8 no vàlid a altres llocs. En aquest cas la convenció és que el "
+"poden ser utf8 no vàlid a altres llocs. En este cas la convenció és que el "
 "caràcter nul terminador s'hauria d'incloure com l'últim caràcter de la "
 "matriu."
 
@@ -620,7 +621,7 @@ msgid ""
 "This is the type of an array of bytestrings. The bytestring type is commonly "
 "used to pass around strings that may not be valid utf8."
 msgstr ""
-"Aquest és el tipus d'una matriu de bytestrings. El tipus bytestring s'usa en "
+"Este és el tipus d'una matriu de bytestrings. El tipus bytestring s'usa en "
 "general per a passar cadenes de caràcters que poden no ser vàlides en utf8."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/dbus-handle'
@@ -639,7 +640,7 @@ msgstr ""
 "El tipus de gestor és un enter amb signe de 32-bit que s'usa, per convenció, "
 "com un índex cap a una matriu de descriptors de fitxers que s'envien "
 "conjuntament amb un missatge D-Bus. Si no esteu interactuant amb D-Bus, "
-"aleshores no hi ha cap raó per a usar aquest tipus."
+"aleshores no hi ha cap raó per a usar este tipus."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/dbus-object-path'
 #: editor/ca.desrt.dconf-editor.gschema.xml:310
@@ -655,7 +656,7 @@ msgid ""
 msgstr ""
 "Un camí d'objecte s'usa per a identificar objectes D-Bus a una destinació "
 "donada al bus. Si no esteu interactuant amb el D-Bus, aleshores no hi ha cap "
-"raó per a usar aquest tipus."
+"raó per a usar este tipus."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/dbus-object-path-array'
 #: editor/ca.desrt.dconf-editor.gschema.xml:317
@@ -671,7 +672,7 @@ msgid ""
 msgstr ""
 "Una matriu de camins d'objectes podria contindre qualsevol nombre de camins "
 "d'objectes (incloent-hi cap: «[]»). Si no esteu interactuant amb el D-Bus, "
-"aleshores no hi ha cap raó per a usar aquest tipus."
+"aleshores no hi ha cap raó per a usar este tipus."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/dbus-signature'
 #: editor/ca.desrt.dconf-editor.gschema.xml:324
@@ -687,7 +688,7 @@ msgid ""
 msgstr ""
 "Una signatura D-Bus és una cadena usada com a signatura de tipus per a un "
 "mètode o missatge del D-Bus. Si no esteu interactuant amb el D-Bus, "
-"aleshores no hi ha cap raó per a usar aquest tipus."
+"aleshores no hi ha cap raó per a usar este tipus."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/dict-entry'
 #: editor/ca.desrt.dconf-editor.gschema.xml:331
@@ -701,7 +702,7 @@ msgid ""
 "dictionary entry is one such mapping."
 msgstr ""
 "Un diccionari assigna valors d'un tipus bàsic a un altre valor (de qualsevol "
-"tipus). Una entrada de diccionari és una d'aquestes assignacions."
+"tipus). Una entrada de diccionari és una d'estes assignacions."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/dictionary'
 #: editor/ca.desrt.dconf-editor.gschema.xml:338
@@ -763,7 +764,8 @@ msgstr "Un enter curt, tipus «n»"
 #. Translators: description of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-16-signed'
 #: editor/ca.desrt.dconf-editor.gschema.xml:368
 msgid "A 16-bit signed integer. See also the “integer-16-unsigned” key."
-msgstr "Un enter amb signe de 16bit. Vegeu també la clau «integer-16-unsigned»."
+msgstr ""
+"Un enter amb signe de 16bit. Vegeu també la clau «integer-16-unsigned»."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-16-unsigned'
 #: editor/ca.desrt.dconf-editor.gschema.xml:373
@@ -773,7 +775,8 @@ msgstr "Un enter curt sense signe, tipus «q»"
 #. Translators: description of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-16-unsigned'
 #: editor/ca.desrt.dconf-editor.gschema.xml:375
 msgid "A 16-bit unsigned integer. See also the “integer-16-signed” key."
-msgstr "Un enter sense signe de 16bit. Vegeu també la clau «integer-16-signed»."
+msgstr ""
+"Un enter sense signe de 16bit. Vegeu també la clau «integer-16-signed»."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-32-signed'
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/relocatable/integer' (with default /ca/desrt/dconf-editor/relocatable-* settings)
@@ -785,7 +788,8 @@ msgstr "Un enter usual, tipus «i»"
 #. Translators: description of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-32-signed'
 #: editor/ca.desrt.dconf-editor.gschema.xml:382
 msgid "A 32-bit signed integer. See also the “integer-32-unsigned” key."
-msgstr "Un enter amb signe de 32bit. Vegeu també la clau «integer-32-unsigned»."
+msgstr ""
+"Un enter amb signe de 32bit. Vegeu també la clau «integer-32-unsigned»."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-32-unsigned'
 #: editor/ca.desrt.dconf-editor.gschema.xml:387
@@ -795,7 +799,8 @@ msgstr "Un enter usual sense signe, tipus «u»"
 #. Translators: description of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-32-unsigned'
 #: editor/ca.desrt.dconf-editor.gschema.xml:389
 msgid "A 32-bit unsigned integer. See also the “integer-32-signed” key."
-msgstr "Un enter sense signe de 32bit. Vegeu també la clau «integer-32-signed»."
+msgstr ""
+"Un enter sense signe de 32bit. Vegeu també la clau «integer-32-signed»."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-64-signed'
 #: editor/ca.desrt.dconf-editor.gschema.xml:394
@@ -805,7 +810,8 @@ msgstr "Un enter llarg, tipus «x»"
 #. Translators: description of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-64-signed'
 #: editor/ca.desrt.dconf-editor.gschema.xml:396
 msgid "A 64-bit signed integer. See also the “integer-64-unsigned” key."
-msgstr "Un enter amb signe de 64bit. Vegeu també la clau «integer-64-unsigned»."
+msgstr ""
+"Un enter amb signe de 64bit. Vegeu també la clau «integer-64-unsigned»."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-64-unsigned'
 #: editor/ca.desrt.dconf-editor.gschema.xml:401
@@ -815,7 +821,8 @@ msgstr "Un enter llarg sense signe, tipus «t»"
 #. Translators: description of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/integer-64-unsigned'
 #: editor/ca.desrt.dconf-editor.gschema.xml:403
 msgid "A 64-bit unsigned integer. See also the “integer-64-signed” key."
-msgstr "Un enter sense signe de 64bit. Vegeu també la clau «integer-64-signed»."
+msgstr ""
+"Un enter sense signe de 64bit. Vegeu també la clau «integer-64-signed»."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/number-with-range'
 #: editor/ca.desrt.dconf-editor.gschema.xml:410
@@ -831,7 +838,7 @@ msgid ""
 msgstr ""
 "Cada configuració de numeral (enters i enters sense signe de qualsevol "
 "tipus, a més dels dobles) es podrien limitar a un rang personalitzat de "
-"valors. Per exemple, aquest enter podria prendre sols un valor entre -2 i 10."
+"valors. Per exemple, este enter podria prendre sols un valor entre -2 i 10."
 
 #. Translators: do not forget the parenthesis, they are meaningful; summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/pair-of-integers'
 #: editor/ca.desrt.dconf-editor.gschema.xml:417
@@ -932,7 +939,7 @@ msgid ""
 "Dconf Editor warns you in that case."
 msgstr ""
 "Una enumeració pot contindre sols un element, però això és probablement un "
-"error. El Dconf Editor vos adverteix en aquest cas."
+"error. El Dconf Editor vos adverteix en este cas."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/weird-range'
 #: editor/ca.desrt.dconf-editor.gschema.xml:460
@@ -946,7 +953,7 @@ msgid ""
 "probably an error. Dconf Editor warns you in that case."
 msgstr ""
 "Un interval podria limitar una clau entera a permetre només un valor, però "
-"això és probablement un error. El Dconf Editor vos adverteix en aquest cas."
+"això és probablement un error. El Dconf Editor vos adverteix en este cas."
 
 #. Translators: summary of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/weird-triv'
 #: editor/ca.desrt.dconf-editor.gschema.xml:467
@@ -959,8 +966,8 @@ msgid ""
 "There’s an empty tuple type (called sometimes “triv”) that is a tuple with "
 "no content, and can only take “()” as value."
 msgstr ""
-"Aquesta és un tipus de tupla buida (anomenat a vegades «triv») que és una "
-"tupla sense contingut, per això sols pots prendre el valor «()»."
+"Esta és un tipus de tupla buida (anomenat a vegades «triv») que és una tupla "
+"sense contingut, per això sols pots prendre el valor «()»."
 
 #. Translators: description of a demo key, see 'dconf-editor /ca/desrt/dconf-editor/Demo/relocatable/boolean' (with default /ca/desrt/dconf-editor/relocatable-* settings)
 #: editor/ca.desrt.dconf-editor.gschema.xml:482
@@ -985,7 +992,7 @@ msgid ""
 "This key is a test for multiple schemas in the same path with conflicting "
 "keys. Non-conflicting keys should have no issues."
 msgstr ""
-"Aquesta clau és una prova per a esquemes múltiples al mateix camí que claus "
+"Esta clau és una prova per a esquemes múltiples al mateix camí que claus "
 "conflictives. Les claus no conflictives no han de tindre problemes."
 
 #. Translators: summary of a demo key, see 'dconf-editor ca.desrt.dconf-editor.Demo.Conflict1 default-value-conflict'
@@ -1002,9 +1009,9 @@ msgid ""
 "keys. It shouldn’t be editable as a key mapped to the same path has a "
 "different default value."
 msgstr ""
-"Aquesta clau és una prova per a esquemes múltiples en el mateix camí amb "
-"claus conflictives. No s'ha de poder editar com una clau assignada al mateix "
-"camí amb un valor predeterminat diferent."
+"Esta clau és una prova per a esquemes múltiples en el mateix camí amb claus "
+"conflictives. No s'ha de poder editar com una clau assignada al mateix camí "
+"amb un valor predeterminat diferent."
 
 #. Translators: summary of a demo key, see 'dconf-editor ca.desrt.dconf-editor.Demo.Conflict1 range-conflict'
 #: editor/ca.desrt.dconf-editor.gschema.xml:517
@@ -1020,9 +1027,9 @@ msgid ""
 "keys. It shouldn’t be editable as a key mapped to the same path has a "
 "different range."
 msgstr ""
-"Aquesta clau és una prova per a esquemes múltiples en el mateix camí amb "
-"claus conflictives. No s'ha de modificar com una clau assignada al mateix "
-"camí, ja que té un rang diferent."
+"Esta clau és una prova per a esquemes múltiples en el mateix camí amb claus "
+"conflictives. No s'ha de modificar com una clau assignada al mateix camí, ja "
+"que té un rang diferent."
 
 #. Translators: summary of a demo key, see 'dconf-editor ca.desrt.dconf-editor.Demo.Conflict1 type-conflict'
 #: editor/ca.desrt.dconf-editor.gschema.xml:524
@@ -1039,9 +1046,9 @@ msgid ""
 "keys. It shouldn’t be editable as a key mapped to the same path has a "
 "different type."
 msgstr ""
-"Aquesta clau és una prova per a esquemes múltiples en el mateix camí amb "
-"claus conflictives. No s'ha de modificar com una clau assignada al mateix "
-"camí, ja que té un tipus diferent."
+"Esta clau és una prova per a esquemes múltiples en el mateix camí amb claus "
+"conflictives. No s'ha de modificar com una clau assignada al mateix camí, ja "
+"que té un tipus diferent."
 
 #. Translators: summary of a demo key, see 'dconf-editor ca.desrt.dconf-editor.Demo.Conflict1 warning-similar'
 #: editor/ca.desrt.dconf-editor.gschema.xml:531
@@ -1057,7 +1064,7 @@ msgid ""
 "keys. It can be edited, since the types are compatible, but it is still an "
 "issue."
 msgstr ""
-"Aquesta clau és una prova per esquemes múltiples al mateix camí amb claus "
+"Esta clau és una prova per esquemes múltiples al mateix camí amb claus "
 "conflictives. Es pot editar, ja que els tipus són compatibles, però és "
 "encara un problema."
 
@@ -1211,7 +1218,7 @@ msgstr "No es pot entendre: massa arguments.\n"
 #. Translators: command-line error message, try 'dconf-editor / a'
 #: editor/dconf-editor.vala:489
 msgid "Cannot understand second argument in this context.\n"
-msgstr "No s'entén el segon argument en aquest context.\n"
+msgstr "No s'entén el segon argument en este context.\n"
 
 #. Translators: command-line error message, try 'dconf-editor org.example /'
 #: editor/dconf-editor.vala:510
@@ -1383,7 +1390,7 @@ msgstr "Aniré amb compte."
 #. Translators: initial "use at your own risk" dialog, the checkbox label
 #: editor/dconf-window.vala:284
 msgid "Show this dialog next time."
-msgstr "Mostra aquest diàleg la pròxima vegada."
+msgstr "Mostra este diàleg la pròxima vegada."
 
 #. Translators: notification text, after a user Ctrl+Q keyboard action; same way to spell the shortcut as in the Settings application
 #: editor/dconf-window.vala:305
@@ -1447,13 +1454,13 @@ msgstr "Menú d'adreces d'interés"
 #: editor/help-overlay.ui:42
 msgctxt "shortcut window"
 msgid "Bookmark this path"
-msgstr "Afig aquest camí a les adreces d'interés"
+msgstr "Afig este camí a les adreces d'interés"
 
 #. Translators: Ctrl-Shift-D action
 #: editor/help-overlay.ui:50
 msgctxt "shortcut window"
 msgid "Unbookmark this path"
-msgstr "Elimina aquest camí de les adreces d'interés"
+msgstr "Elimina este camí de les adreces d'interés"
 
 #. Translators: F10 key action
 #: editor/help-overlay.ui:58
@@ -1639,7 +1646,7 @@ msgstr "Genèric"
 #: editor/help-overlay.ui:293
 msgctxt "shortcut window"
 msgid "Show this help"
-msgstr "Mostra aquesta ajuda"
+msgstr "Mostra esta ajuda"
 
 #. Translators: Shift-F1 action; opens the About dialog
 #: editor/help-overlay.ui:301
@@ -1696,7 +1703,7 @@ msgstr "Els valors donats estan fora de rang."
 #. Translators: tooltip text of the entry's icon (if using an entry) or text displayed under the text view (if using a text view) when editing the value of a key, if the written text cannot be parsed regarding to the key's value type
 #: editor/key-editor-child.vala:33
 msgid "This value is invalid for the key type."
-msgstr "Aquest valor no és vàlid per al tipus de clau."
+msgstr "Este valor no és vàlid per al tipus de clau."
 
 #. Translators: tooltip text of the entry's icon when editing the value of a double key, if the written value cannot be parsed
 #: editor/key-editor-child.vala:380
@@ -1771,7 +1778,7 @@ msgstr "Suprimeix la clau"
 #. Translators: "go to" action in the right-click menu on a "go back" line during search
 #: editor/key-list-box-row.vala:469
 msgid "Go to this path"
-msgstr "Ves a aquest camí"
+msgstr "Ves a este camí"
 
 #. Translators: "open folder" action in the right-click menu on a folder
 #: editor/key-list-box-row.vala:472
@@ -2025,12 +2032,12 @@ msgstr "El valor no és vàlid."
 #. Translators: displayed in the bottom bar in normal sized windows, when the user edits a key (with the "always confirm explicit" behaviour)
 #: editor/modifications-revealer.vala:307
 msgid "The change will be dismissed if you quit this view without applying."
-msgstr "Es descartarà el canvi si eixiu d'aquesta vista sense aplicar-lo."
+msgstr "Es descartarà el canvi si eixiu d'esta vista sense aplicar-lo."
 
 #. Translators: displayed in the bottom bar in normal sized windows, when the user edits a key (with default "always confirm implicit" behaviour notably)
 #: editor/modifications-revealer.vala:313
 msgid "The change will be applied on such request or if you quit this view."
-msgstr "El canvi s'aplicarà si així ho demaneu o si eixiu d'aquesta vista."
+msgstr "El canvi s'aplicarà si així ho demaneu o si eixiu d'esta vista."
 
 #. Translators: Text displayed in the bottom bar; displayed if there are no pending changes, to document what is the "delay mode".
 #: editor/modifications-revealer.vala:337
@@ -2106,7 +2113,7 @@ msgid ""
 "This key is defined and used by more than one schema. This could lead to "
 "problems. Edit value at your own risk."
 msgstr ""
-"Aquesta clau està definida i usada per més d'un esquema. Això pot provocar "
+"Esta clau està definida i usada per més d'un esquema. Això pot provocar "
 "problemes. Editeu el valor sota la vostra responsabilitat."
 
 #. Translators: warning text of an infobar, see 'dconf-editor /ca/desrt/dconf-editor/Demo/Conflict/type-conflict'
@@ -2115,8 +2122,8 @@ msgid ""
 "This key is incompatibly defined and used by more than one schema. It is "
 "impossible to work with its value in a meaningful way."
 msgstr ""
-"Aquesta clau està definida de forma incompatible i usada per més d'un "
-"esquema. És impossible treballar amb aquest valor d'una forma vàlida."
+"Esta clau està definida de forma incompatible i usada per més d'un esquema. "
+"És impossible treballar amb este valor d'una forma vàlida."
 
 #. Translators: warning text of an infobar, when a key is not defined by a schema
 #: editor/registry-info.ui:125
@@ -2127,9 +2134,9 @@ msgid ""
 "want to erase it."
 msgstr ""
 "No hi ha cap esquema disponible. Un esquema descriu com usar una clau i "
-"l'editor del Dconf no pot trobar un esquema associat amb aquesta clau. "
-"L'aplicació que va instal·lar aquesta clau pot haver-se eliminat, o bé "
-"aquesta clau és obsoleta, potser voldreu suprimir-la."
+"l'editor del Dconf no pot trobar un esquema associat amb esta clau. "
+"L'aplicació que va instal·lar esta clau pot haver-se eliminat, o bé esta "
+"clau és obsoleta, potser voldreu suprimir-la."
 
 #. Translators: warning text of an infobar, see 'dconf-editor /ca/desrt/dconf-editor/Demo/weird-enum'
 #: editor/registry-info.ui:172
@@ -2138,9 +2145,9 @@ msgid ""
 "application that installed this schema. If possible, please open a bug about "
 "it."
 msgstr ""
-"Aquesta enumeració ofereix sols una elecció. Això és probablement un error "
-"de l'aplicació que va instal·lar aquest esquema. Si és possible, obriu un "
-"informe d'error sobre això."
+"Esta enumeració ofereix sols una elecció. Això és probablement un error de "
+"l'aplicació que va instal·lar este esquema. Si és possible, obriu un informe "
+"d'error sobre això."
 
 #. Translators: warning text of an infobar, see 'dconf-editor /ca/desrt/dconf-editor/Demo/weird-range'
 #: editor/registry-info.ui:183
@@ -2150,8 +2157,8 @@ msgid ""
 "it."
 msgstr ""
 "La clau entera només pot prendre un valor. Això és probablement un error de "
-"l'aplicació que va instal·lar aquest esquema. Si és possible, obriu un "
-"informe d'error sobre això."
+"l'aplicació que va instal·lar este esquema. Si és possible, obriu un informe "
+"d'error sobre això."
 
 #. Translators: warning text of an infobar, see 'dconf-editor /ca/desrt/dconf-editor/Demo/weird-triv'
 #: editor/registry-info.ui:194
@@ -2161,7 +2168,7 @@ msgid ""
 "it."
 msgstr ""
 "La clau té el tipus «tupla buida» especial. Això és probablement un error de "
-"l'aplicació que ha instal·lat aquest esquema. Si és possible obriu un error "
+"l'aplicació que ha instal·lat este esquema. Si és possible obriu un error "
 "sobre això."
 
 #. Translators: field description when displaying folder properties; name of the folder
@@ -2266,7 +2273,7 @@ msgid ""
 "There are conflicting definitions of this key, getting value would be either "
 "problematic or meaningless."
 msgstr ""
-"Hi ha definicions en conflicte en aquesta clau, obtindre un valor seria "
+"Hi ha definicions en conflicte en esta clau, obtindre un valor seria "
 "problemàtic o sense sentit."
 
 #. Translators: annotation under the entry that allows customizing a key, when displaying key properties; for keys of type "double"
@@ -2391,7 +2398,7 @@ msgstr "Carpetes"
 #. Translators: placeholder text of the keys list when there's nothing to display in a path (not used in current design)
 #: editor/registry-view.vala:23
 msgid "No keys in this path"
-msgstr "No hi ha claus a aquest camí"
+msgstr "No hi ha claus a este camí"
 
 #. Translators: the boolean "true" value; capitalized (if that makes sense)
 #: editor/setting-object.vala:173
